@@ -1,6 +1,6 @@
-# Blog API
+# Blog Editor
 
-A RESTful Blog API built as part of The Odin Project’s Node.js curriculum. The project focuses on creating a functioning API with basic CRUD operations for blog posts, comments, and user/admin content management.
+A React frontend for a RESTful Blog API built as part of The Odin Project’s Node.js curriculum. The project focuses on creating a functioning API with basic CRUD operations for blog posts, comments, and user/admin content management. The React frontend allows users to create and manage posts.
 
 ![Screenshot](assets/editor-landing.png)
 
